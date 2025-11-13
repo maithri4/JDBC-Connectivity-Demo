@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Jyothish R\\Downloads\\JarFiles\\postgresql-42.7.4.jar",
+        "c:\\Users\\Jyothish R\\Downloads\\JarFiles\\mysql-connector-java-8.0.25.jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
+}
